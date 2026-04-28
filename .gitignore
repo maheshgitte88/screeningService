@@ -1,0 +1,114 @@
+/node_modules
+
+.env
+.env.*
+
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+/nyc_output
+
+# logs
+/logs
+*.log
+
+# PM2 logs and runtime files
+.pm2
+ecosystem.config.js.backup
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# temporary files
+/tmp
+/tmp/uploads
+/tmp/processed
+
+# debugging and utility scripts
+verify-*.js
+check-*.js
+diagnostic-*.js
+*-debug.js
+*-test.js
+*-cleanup.js
+
+# archived documentation
+docs-archive/
+
+# OS files
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Config files (if sensitive)
+/config
+.email-gateway.js
+.service-account-file.json
+launch.json
+
+# Build artifacts
+/dist
+/build
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Runtime data
+*.tgz
+*.tar.gz
+.nyc_output
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.test
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+
+# nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+

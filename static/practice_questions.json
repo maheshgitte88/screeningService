@@ -1,0 +1,178 @@
+[
+  {
+    "skill": "general",
+    "mcq": [
+      {
+        "_id": "q1-general-mcq",
+        "questionTitle": "Problem Solving",
+        "question": "When you face a new problem at work, what is the first step you usually take?",
+        "maxTime": 1,
+        "options": {
+          "A": "Jump directly to a solution",
+          "B": "Understand and define the problem",
+          "C": "Ask someone else to solve it",
+          "D": "Ignore the problem for now"
+        },
+        "isMultipleCorrect": false,
+        "isEditorEnable": false,
+        "isAiGenerated": true
+      },
+      {
+        "_id": "q2-general-mcq",
+        "questionTitle": "Teamwork",
+        "question": "Which of the following best describes effective teamwork?",
+        "maxTime": 1,
+        "options": {
+          "A": "Working alone to finish tasks quickly",
+          "B": "Communicating clearly and collaborating with others",
+          "C": "Avoiding sharing ideas",
+          "D": "Taking credit for team achievements alone"
+        },
+        "isMultipleCorrect": false,
+        "isEditorEnable": false,
+        "isAiGenerated": true
+      }
+    ],
+    "audio": [
+      {
+        "_id": "q3-general-audio",
+        "questionTitle": "Communication Skills",
+        "question": "Describe a situation where you had to explain something complex to someone who didn’t have your technical background.",
+        "maxTime": 3,
+        "prepTime": 30,
+        "retakeCount": 2,
+        "isAiGenerated": true
+      },
+      {
+        "_id": "q4-general-audio",
+        "questionTitle": "Conflict Resolution",
+        "question": "Tell us about a time when you handled a disagreement or conflict in a team effectively.",
+        "maxTime": 3,
+        "prepTime": 30,
+        "retakeCount": 2,
+        "isAiGenerated": true
+      }
+    ],
+    "video": [
+      {
+        "_id": "q5-general-video",
+        "questionTitle": "Handling Deadlines",
+        "question": "How do you handle tight deadlines or multiple tasks at the same time?",
+        "maxTime": 3,
+        "prepTime": 30,
+        "retakeCount": 2,
+        "isAiGenerated": true
+      },
+      {
+        "_id": "q6-general-video",
+        "questionTitle": "Adaptability",
+        "question": "Describe a situation where you had to quickly adapt to a major change at work or in a project.",
+        "maxTime": 3,
+        "prepTime": 30,
+        "retakeCount": 2,
+        "isAiGenerated": true
+      }
+    ],
+    "subjective": [
+      {
+        "_id": "q7-general-subjective",
+        "questionTitle": "Career Goals",
+        "question": "Where do you see yourself in the next 3 years, and how do you plan to achieve your goals?",
+        "maxTime": 3,
+        "isAiGenerated": true
+      },
+      {
+        "_id": "q8-general-subjective",
+        "questionTitle": "Strengths and Weaknesses",
+        "question": "What would you consider your greatest strength and one area you’re currently improving on?",
+        "maxTime": 3,
+        "isAiGenerated": true
+      }
+    ],
+    "programming": [
+      {
+        "_id": "q9-general-programming-1",
+        "questionTitle": "Sum of Two Numbers",
+        "question": "<p>Write a program to find the sum of two given numbers.</p>",
+        "isAiGenerated": true,
+        "maxTime": 3,
+        "maxAttempts": 2,
+        "maxCodeSize": 20,
+        "timeLimit": 1,
+        "memoryLimit": 128,
+        "testCases": [
+          {
+            "visible": true,
+            "weightage": 50,
+            "input": "5\n3",
+            "output": "8"
+          },
+          {
+            "visible": true,
+            "weightage": 50,
+            "input": "10\n-5",
+            "output": "5"
+          }
+        ],
+        "supportedLanguages": [
+          {
+            "languageId": 63,
+            "languageName": "JavaScript (Node.js 12.14.0)",
+            "starterCode": "'use strict';\n\n/*\n * Complete the 'addNumbers' function below.\n * The function is expected to return an INTEGER.\n * The function accepts INTEGER a and INTEGER b as parameters.\n *\n * 🚨 INSTRUCTION:\n * Do NOT modify any code outside the 'addNumbers' function.\n * Only write your logic inside the function body.\n */\n\nfunction addNumbers(a, b) {\n    // Write your code here\n}\n\n// --------- Main Code (reads from stdin) ----------\nprocess.stdin.setEncoding('utf8');\nlet input = '';\n\nprocess.stdin.on('data', chunk => input += chunk);\nprocess.stdin.on('end', () => {\n    const lines = input.trim().split('\\n');\n    const a = parseInt(lines[0], 10);\n    const b = parseInt(lines[1], 10);\n    const result = addNumbers(a, b);\n    console.log(result);\n});\n"
+          },
+          {
+            "languageId": 71,
+            "languageName": "Python (3.8.1)",
+            "starterCode": "#!/bin/python3\n\n#\n# Complete the 'add_numbers' function below.\n# The function is expected to return an INTEGER.\n# The function accepts INTEGER a and INTEGER b as parameters.\n#\n# 🚨 INSTRUCTION:\n# Do NOT modify any code outside the 'add_numbers' function.\n# Only write your logic inside the function body.\n#\n\ndef add_numbers(a, b):\n    # Write your code here\n    pass\n\nif __name__ == '__main__':\n    a = int(input().strip())\n    b = int(input().strip())\n    result = add_numbers(a, b)\n    print(result)\n"
+          }
+        ],
+        "weightage": 1
+      },
+      {
+        "_id": "q10-general-programming-2",
+        "questionTitle": "Find Maximum Number",
+        "question": "<p>Write a program to find the maximum number among three given numbers.</p>",
+        "isAiGenerated": true,
+        "maxTime": 4,
+        "maxAttempts": 2,
+        "maxCodeSize": 25,
+        "timeLimit": 1,
+        "memoryLimit": 128,
+        "testCases": [
+          {
+            "visible": true,
+            "weightage": 33,
+            "input": "10\n5\n8",
+            "output": "10"
+          },
+          {
+            "visible": true,
+            "weightage": 33,
+            "input": "3\n7\n2",
+            "output": "7"
+          },
+          {
+            "visible": true,
+            "weightage": 34,
+            "input": "1\n1\n1",
+            "output": "1"
+          }
+        ],
+        "supportedLanguages": [
+          {
+            "languageId": 63,
+            "languageName": "JavaScript (Node.js 12.14.0)",
+            "starterCode": "'use strict';\n\n/*\n * Complete the 'findMaximum' function below.\n * The function is expected to return an INTEGER.\n * The function accepts INTEGER a, INTEGER b, and INTEGER c as parameters.\n *\n * 🚨 INSTRUCTION:\n * Do NOT modify any code outside the 'findMaximum' function.\n * Only write your logic inside the function body.\n */\n\nfunction findMaximum(a, b, c) {\n    // Write your code here\n}\n\n// --------- Main Code (reads from stdin) ----------\nprocess.stdin.setEncoding('utf8');\nlet input = '';\n\nprocess.stdin.on('data', chunk => input += chunk);\nprocess.stdin.on('end', () => {\n    const lines = input.trim().split('\\n');\n    const a = parseInt(lines[0], 10);\n    const b = parseInt(lines[1], 10);\n    const c = parseInt(lines[2], 10);\n    const result = findMaximum(a, b, c);\n    console.log(result);\n});\n"
+          },
+          {
+            "languageId": 71,
+            "languageName": "Python (3.8.1)",
+            "starterCode": "#!/bin/python3\n\n#\n# Complete the 'find_maximum' function below.\n# The function is expected to return an INTEGER.\n# The function accepts INTEGER a, INTEGER b, and INTEGER c as parameters.\n#\n# 🚨 INSTRUCTION:\n# Do NOT modify any code outside the 'find_maximum' function.\n# Only write your logic inside the function body.\n#\n\ndef find_maximum(a, b, c):\n    # Write your code here\n    pass\n\nif __name__ == '__main__':\n    a = int(input().strip())\n    b = int(input().strip())\n    c = int(input().strip())\n    result = find_maximum(a, b, c)\n    print(result)\n"
+          }
+        ],
+        "weightage": 1
+      }
+    ],
+    "totalQuestions": 10
+  }
+]
